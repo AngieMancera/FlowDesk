@@ -6,9 +6,9 @@ flowdesk-churn-analysis
 **Datos:** sintéticos, creados para un caso de estudio.
  
 ## 1. El problema
-- **Situación: FlowDesk crece en MRR con tres planes y clientes en cinco países** qué pasa hoy en el negocio.
-- **Complicación: Las cancelaciones suben desde abril de 2026 y el crecimiento podría venir solo de clientes nuevos** qué cambió o qué preocupa.
-- **Pregunta: ¿qué cuentas están en riesgo o listas para crecer, y qué intervención probamos primero?** la decisión que hay que tomar.
+- **Situación: FlowDesk crece en MRR con tres planes y clientes en cinco países** - qué pasa hoy en el negocio.
+- **Complicación: Las cancelaciones suben desde abril de 2026 y el crecimiento podría venir solo de clientes nuevos** - qué cambió o qué preocupa.
+- **Pregunta: ¿Qué cuentas están en riesgo o listas para crecer, y qué intervención probamos primero?** - la decisión que hay que tomar.
  
 ## 2. Hipótesis
 | # | Hipótesis | Consulta que la prueba |
@@ -18,13 +18,16 @@ flowdesk-churn-analysis
 | H3 |Un motivo de cancelación domina, pero cambia si cuentas clientes o dinero | sql/03_cuanto_vale.sql |
  
 ## 3. Los datos
-Tablas que usé y qué representa una fila en cada una
-- accounts.cvs: Cada fila representa una cuenta
-- churn_events.cvs: Cada fila representa un evento de cancelación.
-- feature_usage.cvs: Cada fila representa el # de veces por fecha y por cliente el uso de una función. 
+| # | Tabla | Qué representa cada fila |
+|---|---|---|
+| 1 | accounts.cvs | una cuenta |
+| 2 | churn_events.cvs | un evento de cancelación |
+| 3 | feature_usage.cvs | el # de veces que fué usada una función, por fecha y por cliente | 
  
 ## 4. Hallazgos
-### [Título-conclusión del resultado 1]
+| # | Tema | Hallazgo |
+|---|---|---|
+| H1 | Cancelaciones por Segmento | El segmento que pierde mas clientes es SMB con el 41,3% de cancelaciones y una perdida de mrr que representa apenas el 7,9%, mientras el segmento Enterprise tiene un porcentaje de cancelaciones del 22,1% y su MRR perdido representa el 65,5% del total del mrr perdido.]
 ### [Título-conclusión del resultado 2]
 ### [Título-conclusión del resultado 3]
  
